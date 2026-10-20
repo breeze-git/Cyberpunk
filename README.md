@@ -3,7 +3,7 @@
 Simple landing page for practice.
 
 ## Demo
-https://breeze-git.github.io/Cyberpunk
+https://cantexitvim.github.io/Cyberpunk
 
 ## Technologies
 - HTML
